@@ -28,13 +28,13 @@ The six programme principles, beginning with "truth before novelty" and "falsifi
 
 ## Where it stands (2026-11-15)
 
-- **NH-01, ReScience C.** A replication of the dreaming Hopfield kernel of Fachechi, Agliari and Barra (2019) was submitted on 2026-10-31 ([ReScience/submissions#147](https://github.com/ReScience/submissions/issues/147), open on 2026-11-15). The replication is partial: in a pre-registered post-freeze ablation, declared to the editors on 2026-11-04, keeping the self-coupling moves the capacity peak to t = 1 and the headline ratio from 3.9 to 1.9 (draft version 2, branch `v2-diagonal` of `rescience-nh01`).
+- **NH-01, ReScience C.** A replication of the dreaming Hopfield kernel of Fachechi, Agliari and Barra (2019) was submitted on 2026-10-31 ([ReScience/submissions#147](https://github.com/ReScience/submissions/issues/147), open on 2026-12-22, labelled as awaiting an editor and reviewers, with no assignee). The replication is partial: in a pre-registered post-freeze ablation, declared to the editors on 2026-11-04, keeping the self-coupling moves the capacity peak to t = 1 and the headline ratio from 3.9 to 1.9 (version 2 of the article, merged into `main` of `rescience-nh01` on 2026-11-08).
 - **bouba_sens.** B-1 and B-2 are reported as non-test / non-measurable, since the network did not learn the task in the regime where they were measured (decision of 2026-11-07, [bouba_sens#24](https://github.com/hypneum-lab/bouba_sens/issues/24)). B-3 is inconclusive: its paired null is not calibrated at large n (catalogue v3, row BS-B3).
 - **RECOMBINE.** In `dream-of-kiki`, the recombine operation shows no added benefit across 4 benchmarks × 4 substrates. This is a non-rejection, with a minimum detectable effect of d ≈ 0.86, reported as a null (catalogue v3, row DOK-H6C).
 - **FOSDEM 2027.** A talk proposal, "Freeze, guard, null, amend", was submitted to the Open Research devroom on 2026-10-31.
 - **OSF.** A landing page for the lab, [osf.io/52nf7](https://osf.io/52nf7), was created on 2026-11-15. It is not a study pre-registration.
 
-## This quarter
+## This quarter (as written on 2026-11-15)
 
 - **Method:** a methods note, "Freeze, guard, null, amend" (`paper-methodo-2026`).
 - **Calibration of decision models:** Zuse-2 (private repository), the only heavy campaign of the quarter, to be frozen and launched only after the methods note and its reading gate.
@@ -61,4 +61,4 @@ Issues and pull requests are welcome. The organisation provides issue templates 
 
 Research and collaboration: clement@lelectronrare.fr. L'Électron Rare (electronic systems design, consulting, training): [www.lelectronrare.fr](https://www.lelectronrare.fr/).
 
-*Page rewritten on 2026-11-15 from the state of the repositories, Zenodo and OSF on that date.*
+*Page rewritten on 2026-11-15 from the state of the repositories, Zenodo and OSF on that date. NH-01 entry updated on 2026-12-22.*
