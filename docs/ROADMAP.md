@@ -32,3 +32,9 @@ git show 12449ff:docs/ROADMAP.md
 Documents of this repository that cite `ROADMAP.md:<line>` refer to the
 public version in force at their date (a few cite the `ROADMAP.md` of
 `baby-brain` instead; the context says which).
+
+## Reproducing a result across projects · 2026-12-27
+
+Start from the study repository and record its revision, the protocol version and the unit of replication. A portability check answers whether the same inputs produce the same states on a second implementation. It cannot change a scientific verdict on its own.
+
+For the Hopfield studies, use the [P1bis protocol](https://github.com/hypneum-lab/nerve-wml/tree/master/docs/prereg/hopfield-p1bis-ext) to identify the original endpoint. Keep exact stability, recovery from damaged cues and error-tolerant recall in separate columns. Report a hardware comparison only with a common timing boundary and an explicit meter domain. Document counterexamples, unavailable devices and fallback execution in the study record before updating the hypothesis catalogue.
