@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" role="img" aria-labelledby="name">
+  <title id="name">Hypneum Lab · Hypneum Lab</title>
+  <rect width="128" height="128" rx="30" fill="#103444"/><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 35V93M103 35V93" stroke="#f7fbff" stroke-width="14"/>
+    <path d="M25 80C46 80 46 48 64 48S82 80 103 80" stroke="#54efd0" stroke-width="12"/>
+    <path d="M25 48C46 48 46 80 64 80S82 48 103 48" stroke="#f7fbff" stroke-width="9"/>
+    <circle cx="64" cy="48" r="8" fill="#54efd0"/>
+  </g>
+</svg>

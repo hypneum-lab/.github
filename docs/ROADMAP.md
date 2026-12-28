@@ -38,3 +38,15 @@ public version in force at their date (a few cite the `ROADMAP.md` of
 Start from the study repository and record its revision, the protocol version and the unit of replication. A portability check answers whether the same inputs produce the same states on a second implementation. It cannot change a scientific verdict on its own.
 
 For the Hopfield studies, use the [P1bis protocol](https://github.com/hypneum-lab/nerve-wml/tree/master/docs/prereg/hopfield-p1bis-ext) to identify the original endpoint. Keep exact stability, recovery from damaged cues and error-tolerant recall in separate columns. Report a hardware comparison only with a common timing boundary and an explicit meter domain. Document counterexamples, unavailable devices and fallback execution in the study record before updating the hypothesis catalogue.
+
+## Reading guide · 2026-12-28
+
+```mermaid
+flowchart TD
+    A["Research question"] --> B["Memory and replay"]
+    A --> C["Communication and binding"]
+    B --> D["Measure delayed retrieval"]
+    C --> E["Intervene on message content"]
+```
+
+[Back to the README](../README.md) · [Logo (SVG)](assets/hypneum-logo.svg)
